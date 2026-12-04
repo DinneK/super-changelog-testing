@@ -1,0 +1,21 @@
+Weekly Changelog Summary* (2026-11-27 to 2026-12-04)
+
+• 65 of 184 repos with activity
+• 89 commits | 167 PRs | 4 issues
+
+*Key Changes:*
+• super-changelog: Added Initial release of super-changelog
+• super-changelog: Added Weekly pipeline (`run_weekly.py`) producing full and condensed summary PRs
+• libyears: Fixed Keep every retained unmeasurable Maven Declared occurrence individually visible
+• libyears: Fixed Align ordinary Maven Declared measurements in a module-qualified table with
+• libyears: Changed Keep ordinary directory reports focused on positively relevant ecosystems, with
+• libyears: Added Add an explicit extended SBOM metadata budget for larger local inventories,
+• libyears: Added Measure a separate local CycloneDX JSON 1.5 SBOM inventory using supported exact
+• libyears: Changed Upgrade JSON output from schema v2 to schema v3. This is an intentional
+
+*Most Active Repos:*
+• *emmy-app*: 28 commits, 38 PRs
+• *mint-app*: 11 commits, 26 PRs
+• *ztmf-ui*: 5 commits, 10 PRs
+• *ztmf*: 5 commits, 9 PRs
+• *easi-app*: 4 commits, 9 PRs
