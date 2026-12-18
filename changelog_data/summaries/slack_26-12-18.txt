@@ -1,0 +1,21 @@
+Weekly Changelog Summary* (2026-12-11 to 2026-12-18)
+
+• 22 of 184 repos with activity
+• 73 commits | 102 PRs | 5 issues
+
+*Key Changes:*
+• super-changelog: Added Initial release of super-changelog
+• super-changelog: Added Weekly pipeline (`run_weekly.py`) producing full and condensed summary PRs
+• libyears: Added Run the automatic Python fresh resolution preview directly from a trusted
+• libyears: Fixed Keep every retained unmeasurable Maven Declared occurrence individually visible
+• libyears: Fixed Align ordinary Maven Declared measurements in a module-qualified table with
+• libyears: Changed JSON consumers should accept **schema 4** for every scan. Python rows measured
+• libyears: Added A regular installation in a CPython 3.11 macOS arm64 virtual environment
+• libyears: Added On the public metrics checkout, static Python coverage was 0/7. The cold
+
+*Most Active Repos:*
+• *emmy-app*: 33 commits, 42 PRs
+• *mint-app*: 8 commits, 25 PRs
+• *fast-facts-2.0*: 9 commits, 3 PRs
+• *ztmf*: 1 commits, 7 PRs
+• *libyears*: 7 commits, 0 PRs
